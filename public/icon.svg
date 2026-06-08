@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Su Propiedad">
+  <rect width="512" height="512" rx="96" fill="#0A2540"/>
+  <!-- Techo -->
+  <path d="M256 132 L120 256 L392 256 Z" fill="#0FB5BA"/>
+  <!-- Muros -->
+  <rect x="156" y="244" width="200" height="148" rx="14" fill="#FFFFFF"/>
+  <!-- Puerta -->
+  <rect x="232" y="312" width="48" height="80" rx="10" fill="#0FB5BA"/>
+  <!-- Ventana -->
+  <rect x="296" y="300" width="40" height="40" rx="8" fill="#0A2540"/>
+  <!-- Base / piso turquesa -->
+  <rect x="140" y="392" width="232" height="16" rx="8" fill="#0FB5BA"/>
+</svg>

@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  /* Fuente mínima 16px: legible sin zoom para personas mayores */
+  font-size: 16px;
+}
+
+body {
+  background-color: #f4f7fa;
+  color: #0a2540;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Respeta el área segura del celular (notch / barra inferior) */
+.safe-bottom {
+  padding-bottom: calc(env(safe-area-inset-bottom) + 5.5rem);
+}
+
+/* Anima la entrada de tarjetas y modales suavemente */
+@keyframes aparecer {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.aparecer {
+  animation: aparecer 0.25s ease-out;
+}
+
+/* Oculta la scrollbar horizontal en los tabs */
+.sin-scrollbar::-webkit-scrollbar { display: none; }
+.sin-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }

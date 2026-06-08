@@ -1,0 +1,20 @@
+{
+  "name": "Su Propiedad — Portal del Propietario",
+  "short_name": "Su Propiedad",
+  "description": "Vea en tiempo real lo que pasa en su departamento en Cancún.",
+  "lang": "es-MX",
+  "start_url": "/inicio",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0A2540",
+  "theme_color": "#0A2540",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any",
+      "purpose": "any maskable"
+    }
+  ]
+}
